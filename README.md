@@ -9,7 +9,7 @@ implementations in TypeScript on the side.
 
 [![henryj-dev](https://img.shields.io/badge/org-henryj--dev-0969da?style=flat-square&logo=github&logoColor=white)](https://github.com/henryj-dev)
 [![Email](https://img.shields.io/badge/email-github%2Bm--profile%40yrneh.dev-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:github+m-profile@yrneh.dev)
-[![Blog](https://img.shields.io/badge/blog-hyochan.site-8250df?style=flat-square&logo=rss&logoColor=white)](https://hyochan.site)
+[![Blog](https://img.shields.io/badge/blog-yrneh.dev-8250df?style=flat-square&logo=rss&logoColor=white)](https://yrneh.dev/en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yrneh--jang-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yrneh-jang/)
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
